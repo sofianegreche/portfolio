@@ -4,7 +4,7 @@
 
 [Profil GitHub](https://github.com/sofianegreche) · [LinkedIn](https://www.linkedin.com/in/sofia-negreche-119a88433/) · [E-mail](mailto:Sofia.negreche@git.swiss)
 
-Ce dépôt regroupe mes comptes rendus de formation : hardware, systèmes, virtualisation, réseau, développement web et cloud.
+Ce dépôt regroupe mes comptes rendus de formation : hardware, systèmes, virtualisation, réseau, développement web, programmation C# et cloud.
 
 ## Projets de groupe
 
@@ -56,6 +56,12 @@ Le détail de ce que j'ai fait dans chaque projet : **[Mes parties dans les proj
 - [Projet 5 — Comparatif Code vs No-Code](04-developpement-web/projet5-code-vs-no-code.md)
 - [Projet Atelier PC — Site de demande de devis](04-developpement-web/projet-atelier-pc-devis.md)
 
+### Algorithmique orientée C#
+
+- [Projet 1 — Application de gestion d'une bibliothèque](https://hackmd.io/@sofianegreche/SyHvTZjJmg)
+- [Projet 2 — Tri et recherche dans un jeu de données clients](https://hackmd.io/@sofianegreche/HktyiH317e)
+- [Projet 3 — Petite application de gestion de stock avec fichiers](https://hackmd.io/@sofianegreche/HJzrQ2akmg)
+
 ### Cloud
 
 - [Création d'une VM Debian 13 pour héberger GLPI](05-cloud/vm-debian-glpi-openstack.md) (en cours)
@@ -67,5 +73,6 @@ Le détail de ce que j'ai fait dans chaque projet : **[Mes parties dans les proj
 - Réseau : adressage IP, VLAN, routage, pare-feu, Cisco (GNS3), diagnostic de pannes
 - Cloud : OpenStack (Infomaniak), Debian, GLPI
 - Développement web : HTML, CSS, JavaScript, accessibilité, No-Code (Wix)
+- Programmation C# : applications console, classes, algorithmes de tri et de recherche, persistance en JSON
 - Jeu vidéo : Unity, C#
 - Travail en équipe avec Git et GitHub (branches, pull requests, relecture)
