@@ -4,7 +4,19 @@
 
 [Profil GitHub](https://github.com/sofianegreche) · [LinkedIn](https://www.linkedin.com/in/sofia-negreche-119a88433/) · [E-mail](mailto:Sofia.negreche@git.swiss)
 
-Ce dépôt regroupe mes comptes rendus de formation : hardware, systèmes, virtualisation, réseau, développement web, programmation C# et cloud.
+Ce dépôt regroupe mes comptes rendus de formation : hardware, systèmes, virtualisation, réseau, développement web, cloud et programmation C#.
+
+## Sommaire
+
+| Domaine | Contenu | Outils et technologies |
+|---|---|---|
+| [Projets de groupe](00-projets-de-groupe/) | 2 projets en équipe de 5 | HTML, CSS, JavaScript, Firebase, Unity, C# |
+| [Hardware et systèmes](01-hardware-et-systemes/) | 8 comptes rendus | Windows 10, Ubuntu |
+| [Virtualisation](02-virtualisation/) | 4 comptes rendus | VMware, Proxmox, ESXi |
+| [Réseau](03-reseau/) | 6 comptes rendus | Cisco, GNS3 |
+| [Développement web](04-developpement-web/) | 9 comptes rendus | HTML, CSS, JavaScript, Wix |
+| [Cloud](05-cloud/) | 1 compte rendu (en cours) | OpenStack (Infomaniak), Debian, GLPI |
+| [Programmation C#](06-programmation-csharp/) | 3 comptes rendus | C#, .NET, JSON |
 
 ## Projets de groupe
 
@@ -56,15 +68,15 @@ Le détail de ce que j'ai fait dans chaque projet : **[Mes parties dans les proj
 - [Projet 5 — Comparatif Code vs No-Code](04-developpement-web/projet5-code-vs-no-code.md)
 - [Projet Atelier PC — Site de demande de devis](04-developpement-web/projet-atelier-pc-devis.md)
 
-### Algorithmique orientée C#
-
-- [Projet 1 — Application de gestion d'une bibliothèque](https://hackmd.io/@sofianegreche/SyHvTZjJmg)
-- [Projet 2 — Tri et recherche dans un jeu de données clients](https://hackmd.io/@sofianegreche/HktyiH317e)
-- [Projet 3 — Petite application de gestion de stock avec fichiers](https://hackmd.io/@sofianegreche/HJzrQ2akmg)
-
 ### Cloud
 
 - [Création d'une VM Debian 13 pour héberger GLPI](05-cloud/vm-debian-glpi-openstack.md) (en cours)
+
+### Programmation C# (Algorithmique orientée C#)
+
+- [Projet 1 — Application de gestion d'une bibliothèque](06-programmation-csharp/projet1-gestion-bibliotheque.md)
+- [Projet 2 — Tri et recherche dans un jeu de données clients](06-programmation-csharp/projet2-tri-recherche-clients.md)
+- [Projet 3 — Petite application de gestion de stock avec fichiers](06-programmation-csharp/projet3-gestion-stock-fichiers.md)
 
 ## Compétences
 
