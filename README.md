@@ -16,7 +16,7 @@ Ce dépôt regroupe mes comptes rendus de formation : hardware, systèmes, virtu
 | [Réseau](03-reseau/) | 6 comptes rendus | Cisco, GNS3 |
 | [Développement web](04-developpement-web/) | 9 comptes rendus | HTML, CSS, JavaScript, Wix |
 | [Cloud](05-cloud/) | 1 compte rendu (en cours) | OpenStack (Infomaniak), Debian, GLPI |
-| [Programmation C#](06-programmation-csharp/) | 3 comptes rendus | C#, .NET, JSON |
+| [Programmation C#](06-programmation-csharp/) | 4 comptes rendus | C#, .NET, JSON, Windows Forms |
 
 ## Projets de groupe
 
@@ -77,6 +77,7 @@ Le détail de ce que j'ai fait dans chaque projet : **[Mes parties dans les proj
 - [Projet 1 — Application de gestion d'une bibliothèque](06-programmation-csharp/projet1-gestion-bibliotheque.md)
 - [Projet 2 — Tri et recherche dans un jeu de données clients](06-programmation-csharp/projet2-tri-recherche-clients.md)
 - [Projet 3 — Petite application de gestion de stock avec fichiers](06-programmation-csharp/projet3-gestion-stock-fichiers.md)
+- [Projet 4 — Application avec interface graphique simple (Windows Forms)](06-programmation-csharp/projet4-interface-windows-forms.md)
 
 ## Compétences
 
@@ -85,6 +86,6 @@ Le détail de ce que j'ai fait dans chaque projet : **[Mes parties dans les proj
 - Réseau : adressage IP, VLAN, routage, pare-feu, Cisco (GNS3), diagnostic de pannes
 - Cloud : OpenStack (Infomaniak), Debian, GLPI
 - Développement web : HTML, CSS, JavaScript, accessibilité, No-Code (Wix)
-- Programmation C# : applications console, classes, algorithmes de tri et de recherche, persistance en JSON
+- Programmation C# : applications console et interface graphique (Windows Forms), classes, algorithmes de tri et de recherche, persistance en JSON
 - Jeu vidéo : Unity, C#
 - Travail en équipe avec Git et GitHub (branches, pull requests, relecture)
