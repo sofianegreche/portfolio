@@ -16,7 +16,7 @@ Ce dépôt regroupe mes comptes rendus de formation : hardware, systèmes, virtu
 | [Réseau](03-reseau/) | 6 comptes rendus | Cisco, GNS3 |
 | [Développement web](04-developpement-web/) | 9 comptes rendus | HTML, CSS, JavaScript, Wix |
 | [Cloud](05-cloud/) | 1 compte rendu (en cours) | OpenStack (Infomaniak), Debian, GLPI |
-| [Programmation C#](06-programmation-csharp/) | 4 comptes rendus | C#, .NET, JSON, Windows Forms |
+| [Programmation C#](06-programmation-csharp/) | 5 comptes rendus | C#, .NET, JSON, Windows Forms, xUnit |
 
 ## Projets de groupe
 
@@ -78,6 +78,7 @@ Le détail de ce que j'ai fait dans chaque projet : **[Mes parties dans les proj
 - [Projet 2 — Tri et recherche dans un jeu de données clients](06-programmation-csharp/projet2-tri-recherche-clients.md)
 - [Projet 3 — Petite application de gestion de stock avec fichiers](06-programmation-csharp/projet3-gestion-stock-fichiers.md)
 - [Projet 4 — Application avec interface graphique simple (Windows Forms)](06-programmation-csharp/projet4-interface-windows-forms.md)
+- [Projet 5 — Moteur de règles métier](06-programmation-csharp/projet5-moteur-de-regles.md)
 
 ## Compétences
 
